@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Literary Tab",
+  "version": "1.0",
+  "description": "New tab page that shows the time in literary format.",
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  }
+}
