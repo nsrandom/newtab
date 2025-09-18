@@ -25,3 +25,32 @@ h2 {
     font-weight: 300;
     margin-top: 0.5rem;
 }
+
+#current-time {
+    color: #ffffff;
+    margin: 0 auto;
+}
+
+.quote {
+    font-size: 2rem;
+    font-weight: 100;
+    margin-bottom: 0.5rem;
+}
+
+.time-text {
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.book {
+    text-align: right;
+    font-size: 1.5rem;
+    font-weight: 200;
+}
+
+.author {
+    text-align: right;
+    font-size: 1.5rem;
+    font-weight: 200;
+}
+
