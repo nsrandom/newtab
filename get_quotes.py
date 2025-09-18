@@ -86,8 +86,7 @@ for time, quotes in all_quotes.items():
         html += quote[index + tlen:]
         html += "</p>\n"
         
-        html += "<p class='book'>" + book + "</p>\n"
-        html += "<p class='author'>" + author + "</p>\n"
+        html += "<p><span class='book'>-- " + book + "</span><span class='author'>, by " + author + "</span></p>\n"
 
         html += "</div>\n"
         qdata["html"] = html

@@ -27,17 +27,22 @@ h2 {
 }
 
 #current-time {
-    color: #ffffff;
-    margin: 0 auto;
+    color: #bbbbbb;
+    padding: 200px 400px;
+
+    font-family: "Crimson Pro", serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
 }
 
 .quote {
     font-size: 2rem;
-    font-weight: 100;
     margin-bottom: 0.5rem;
 }
 
 .time-text {
+    color: #ffffff;
     font-size: 2rem;
     font-weight: 600;
 }
@@ -45,12 +50,12 @@ h2 {
 .book {
     text-align: right;
     font-size: 1.5rem;
-    font-weight: 200;
+    font-style: italic;
 }
 
 .author {
     text-align: right;
     font-size: 1.5rem;
-    font-weight: 200;
+    font-style: italic;
 }
 
